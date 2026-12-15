@@ -18,6 +18,8 @@
   <a href="https://x.com/KiteHarborGames">X</a>
 </p>
 
+<p align="center">On YouTube, TikTok, Instagram and X we are <b>@kiteharborgames</b>. On GitHub we are <b>kiteharbor</b>.</p>
+
 ## Games
 
 | | |
@@ -27,9 +29,15 @@
 
 ## Open source
 
+The tools we build for our own games, free for yours under the MIT licence.
+
 | | |
 | --- | --- |
 | [**godot-content-kit**](https://github.com/kiteharbor/godot-content-kit) | Change a Godot game's texts, tables, pictures and sounds without a store release: a signed content pack, a Godot 4 client and a web editor that saves as pull requests. |
+| [**blender-model-kit**](https://github.com/kiteharbor/blender-model-kit) | Build a game's 3D models in code with Blender, paint each model's texture texel by texel, gate the geometry, and review old and new side by side on a catalogue page. |
+| [**icon-cutout**](https://github.com/kiteharbor/icon-cutout) | Cut objects out of pictures painted on a white ground (game icons, generated art) on your own computer, with BiRefNet. Nothing goes to the cloud. |
+| [**local-video-helper**](https://github.com/kiteharbor/local-video-helper) | Short narrated videos made on your own computer: HTML and GSAP scenes, a local voice, MP4, slides and an interactive page. |
+| [**video-to-lesson**](https://github.com/kiteharbor/video-to-lesson) | Turn a game dev video into a lesson an AI coding agent can read: transcript, key frames, code from the screen. Runs on your computer. |
 
 ## What we post
 
